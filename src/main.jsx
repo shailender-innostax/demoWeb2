@@ -25,7 +25,7 @@ function App() {
     <main className="page">
       <section className="card">
         <span className="eyebrow">Demo</span>
-        <h1>Download example file</h1>
+        <h1>Download example</h1>
         <p>Click the button below to download a sample text file.</p>
         <button className="download-button" type="button" onClick={downloadExampleFile}>
           Download example file
